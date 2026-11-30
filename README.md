@@ -1,6 +1,6 @@
 # Case-control analysis pipeline
 
-This project is a template for a MGEN 613 case-control analysis. It accepts one CSV, validates and cleans it with Python, then performs descriptive statistics, logistic regression, multiple-testing correction, and figures in R. Bash orchestrates the complete run.
+This project is a template for MGEN 613- Coding for Bioinformatics course. It accepts one CSV, validates and cleans it with Python, then performs descriptive statistics, logistic regression, multiple-testing correction, and figures in R. Bash orchestrates the complete run.
 
 ## Input CSV
 
